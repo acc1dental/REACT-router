@@ -1,0 +1,62 @@
+.grow{
+                width: 100%;
+                height: 710px;
+                display: flex;
+                align-items: center;
+                padding: 50px 100px;
+                background-color: #FFF7F4;
+
+                .left{
+                    width: 50%;
+
+                    .us{
+                        color: #FF5300;
+                    }
+                    h1{
+                        font-size: 40px;
+                    }
+
+                    p{
+                        color: #7B7B7B;
+                        padding: 20px 0;
+                        font-size: 18px;
+                    }
+
+                    .three{
+                        p{
+                            color: black;
+                            font-size: 18px;
+                            padding: 10px 0;
+                        }
+                    }
+                }
+
+                .right{
+                    width: 50%;
+                }
+            }
+
+            @media screen and (max-width: 447px){
+
+                .grow{
+                
+                flex-direction: column;
+                padding: 20px 20px;
+                height: auto;
+                
+
+                .left{
+                    width: 100%;
+                }
+
+                .right{
+                    width: 100%;
+                    padding: 20px 20px;
+
+                    img{
+                        width: 100%;
+                        height: 100%;
+                    }
+                }
+            }
+            }
